@@ -4,9 +4,20 @@ Single-player Tetris for an Arduino UNO, played on an 8×8 LED matrix with an an
 
 ## Demo
 
-- [▶ Demo 1](demo/demo_1.mp4)
-- [▶ Demo 2](demo/demo_2.mp4)
-- [▶ Demo 3](demo/demo_3.mp4)
+
+
+https://github.com/user-attachments/assets/0c0b4358-fae7-4a90-8278-932728c556a3
+
+
+
+https://github.com/user-attachments/assets/4fd914f4-4b59-47bc-b9c3-4d8d3a0db429
+
+
+
+
+https://github.com/user-attachments/assets/1a90f2c0-49b0-40e3-a177-632a69de7c5f
+
+
 
 ## Controls
 
